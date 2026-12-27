@@ -154,3 +154,8 @@ os.makedirs("/output", exist_ok=True)
 with open("/output/entry.png", "wb") as fh:
     fh.write(png)
 print("wrote", len(png), "bytes")
+
+# Revision note: the first pass had every arm doing kitchen work
+# and the scene felt static. Giving one arm the job of waving a
+# customer in and another the tasting spoon turned a portrait
+# into a busy service moment, which is the brief's whole point.
